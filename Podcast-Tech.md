@@ -24,7 +24,42 @@ It's also helpful to use a [newsman's loop](http://blog.audio-technica.com/fred-
 If you're don't care about portability and are going to always be recording in the same space, you can get a conventional microphone like the [Shure SM58](http://www.amazon.com/gp/product/B000CZ0R42), along with [cable](http://www.amazon.com/gp/product/B001JI2KHS), [windscreens](http://www.amazon.com/gp/product/B005CERXFO), and [boom stands](http://www.amazon.com/Stage-Stands-MS7701B-Tripod-Microphone/dp/B000978D58/).  
 
 **Placeholder for notes about levels when setting up microphones**  
-And too high vs too low
+And too high vs too low  
+
+**Recording over Skype**  
+Recording through Skype is a bit more involved. The approach described here creates separate recordings of each side of the conversation, which then have to be time-synced and combined in the editing process.  
+
+To record your side of the conversation, use your normal hardware recorder (such as the Zoom) and the microphones you bought for it. Use headphones for the skype call so that you only end up recording your side of the conversation on your local recorder. You'll record your guest's voice via Skype on your computer. Yes, this setup seems insane to me too, but that's where we are.  
+
+For your guest on the other end of the call, just ask them to do it in as quiet a place as possible and to use the Apple earbuds with built-in mic - it's not a fancy mic, but it's better than the mac built-in mic and should be an easier requirement than asking them to get a more expensive one. You can also ask them to use the voice memo on their phone to make a backup recording of just their side of the conversation (which is all it will hear if they're using the headphones), just in case.  
+
+On the recording side, you need to redirect the audio output from Skype directly to the software you're using to record as well as to your speakers/headphones so you can hear your guest. One way to do this is with a tool called Soundflower, which appears to be abandoned but still worked for me on El Capitan. There may be other options but this was recommended to me by Ben, our sound engineer, and I haven't researched other options. The latest version, as of this writing, can be found here https://github.com/mattingalls/Soundflower/releases/tag/2.0b2 Download the Soundflower-2.0b2.dmg installer and, since it's not properly signed, you can only run it by control-clicking on it, choosing "Open" and then confirm by clicking "Open" in the dialog box. Soundflower doesn't have an interface or application to open, it installs a kernel extension which creates virtual audio devices which will show up in various applications.  
+
+You'll also need the Audacity application to do the actual recording. It's free, you can grab it here http://www.audacityteam.org/.  
+
+To configure the audio streams, in the Mac Finder, open the application "Audio MIDI Setup", which is in Applications -> Utilities. Click the "+" sign in the lower left-hand corner and choose "Create Multi-Output Device":  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/Create+Device.png)
+
+And then make sure that "Built-in Output" and "Soundflower (2ch)" are both checked in the "Use" column:  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/Configure+Device.png)
+
+Use the "2ch" device instead of the "6ch" device. "Drift Correction" seems to get automatically checked, I just left it that way and haven't really researched the implications, seemed to work fine.  
+
+In Skype, go to Preferences -> Audio/Video and and change "Speakers" to "Multi-Output Device":  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/Configure+Skype.png)
+
+In Audacity, go to Preferences -> Devices and in the "Recording" section, choose "Soundflower (2ch)" for the Device and set Channels to "1 (Mono)" for podcast recording:  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/Configure+Audacity.png)
+
+Skype's audio will now be redirected directly to Audacity as well as output through the system's speakers so you can hear it. Use headphones (with our without a built-in mic) when you're using skype so your local recording setup doesn't pick up that audio.  
+
+You can and should test your Skype recording setup ahead of time by either phoning a friend on Skype or by using an echo service. Skype provides an automated Skype account with the username "echo123" which you can call on Skype, it will speak some audio, let you record a message, and then play it back to you https://support.skype.com/en/faq/FA265/how-can-i-test-my-sound-is-working-properly. You can record yourself calling this contact, talking to it, and listening to the output. Through your headphones, everything should sound fine like a normal Skype call and you'll hear both sides of the conversation. When you play back your recording afterward, you should only hear the Skype side of the call and not what you said (until the service plays it back).  
+
+This setup gets a bit more complicated if you have two people on one end of the Skype call. We had two people on the recording side and we got a headphone splitter, attached to the computer, so we could both use headphones to hear the guest, and then we both wore microphones attached to the local Zoom recorder.  
 
 **Recording space**  
 The short version is find the quietest possible space, a room with no windows and a door that closes and seals, and the fewest possible hard surfaces - carpeted floor, soft material on the walls and ceiling, etc. You probably won't find this room, but at a minimum, a room with no outside windows (especially facing the street), a door that closes, and as little foot traffic and conversation surrounding the room as possible.  
