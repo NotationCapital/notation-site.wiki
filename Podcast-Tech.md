@@ -51,7 +51,7 @@ Control-click on "Multi-output Device" and select "Use this device for sound out
 
 ![](https://s3.amazonaws.com/notationcapitalwiki/SelectSoundOutput.png)  
 
-Under "Multi-output Device" select "Soundflower (2ch)" and adjust the Master volume slider on the right to somewhere between 20-30% of maximum. Adjust this is the recorded audio from Skype is too soft or too loud:  
+Under "Multi-output Device" select "Soundflower (2ch)" and adjust the Master volume slider on the right to somewhere between 20-30% of maximum. Adjust this if the recorded audio from Skype is too soft or too loud:  
 
 ![](https://s3.amazonaws.com/notationcapitalwiki/MasterVolume.png)  
 
