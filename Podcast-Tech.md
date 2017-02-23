@@ -33,7 +33,7 @@ To record your side of the conversation, use your normal hardware recorder (such
 
 For your guest on the other end of the call, just ask them to do it in as quiet a place as possible and to use the Apple earbuds with built-in mic - it's not a fancy mic, but it's better than the mac built-in mic and should be an easier requirement than asking them to get a more expensive one. You can also ask them to use the voice memo on their phone to make a backup recording of just their side of the conversation (which is all it will hear if they're using the headphones), just in case.  
 
-On the recording side, you need to redirect the audio output from Skype directly to the software you're using to record as well as to your speakers/headphones so you can hear your guest. One way to do this is with a tool called Soundflower, which appears to be abandoned but still worked for me on El Capitan. There may be other options but this was recommended to me by Ben, our sound engineer, and I haven't researched other options. The latest version, as of this writing, can be found here https://github.com/mattingalls/Soundflower/releases/tag/2.0b2 Download the Soundflower-2.0b2.dmg installer and, since it's not properly signed, you can only run it by control-clicking on it, choosing "Open" and then confirm by clicking "Open" in the dialog box. Soundflower doesn't have an interface or application to open, it installs a kernel extension which creates virtual audio devices which will show up in various applications.  
+On the recording side, you need to redirect the audio output from Skype directly to the software you're using to record as well as to your speakers/headphones so you can hear your guest. One way to do this is with a tool called Soundflower, which appears to be abandoned but still worked for me on El Capitan. There may be other options but this was recommended to me by Ben, our sound engineer, and I haven't researched other options. The latest version, as of this writing, can be found here https://github.com/mattingalls/Soundflower/releases/tag/2.0b2 Download the Soundflower-2.0b2.dmg installer and, since it's not properly signed, you can only run it by control-clicking on it, choosing "Open" and then confirm by clicking "Open" in the dialog box. Soundflower doesn't have an interface or application to open, it installs a kernel extension which creates virtual audio devices which will show up in various applications. Yay, reboot.  
 
 You'll also need the Audacity application to do the actual recording. It's free, you can grab it here http://www.audacityteam.org/.  
 
@@ -46,6 +46,22 @@ And then make sure that "Built-in Output" and "Soundflower (2ch)" are both check
 ![](https://s3.amazonaws.com/notationcapitalwiki/Configure+Device.png)
 
 Use the "2ch" device instead of the "6ch" device. "Drift Correction" seems to get automatically checked, I just left it that way and haven't really researched the implications, seemed to work fine.  
+
+Control-click on "Multi-output Device" and select "Use this device for sound output" if there is not already a speaker symbol to the right of the Multi-output Device:
+
+![](https://s3.amazonaws.com/notationcapitalwiki/SelectSoundOutput.png)  
+
+Under "Multi-output Device" select "Soundflower (2ch)" and adjust the Master volume slider on the right to somewhere between 20-30% of maximum. Adjust this is the recorded audio from Skype is too soft or too loud:  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/MasterVolume.png)  
+
+The final config should look like this:  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/FinalConfig.png)  
+
+Option-click on the volume control in the finder to select output and input devices:  
+
+![](https://s3.amazonaws.com/notationcapitalwiki/SystemSoundConfig.png)  
 
 In Skype, go to Preferences -> Audio/Video and and change "Speakers" to "Multi-Output Device":  
 
