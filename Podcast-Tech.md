@@ -55,6 +55,8 @@ Under "Multi-output Device" select "Soundflower (2ch)" and adjust the Master vol
 
 ![](https://s3.amazonaws.com/notationcapitalwiki/MasterVolume.png)  
 
+And make sure none of the boxes in the "Muted" column are checked.  
+
 The final config should look like this:  
 
 ![](https://s3.amazonaws.com/notationcapitalwiki/FinalConfig.png)  
