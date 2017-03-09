@@ -1,9 +1,15 @@
 
 ### Equipment
 
-* [Zoom H5 Four-Track Portable Recorder](http://www.amazon.com/Zoom-H5-Four-Track-Portable-Recorder/dp/B00KCXMBES)
-* 3 of these [Giant Squid Audio Lab Omnidirectional Microphone](http://www.amazon.com/Giant-Squid-Audio-Lab-Omnidirectional/dp/B00HWMG44U)
-* 2 of these [Rode VXLR Adapter for VideoMic Mini-Jack Female to XLR Male](http://www.amazon.com/Rode-VXLR-Adapter-VideoMic-Mini-Jack/dp/B000Y021NA)
+* [Zoom H5 Four-Track Portable Recorder](http://www.amazon.com/Zoom-H5-Four-Track-Portable-Recorder/dp/B00KCXMBES)  
+
+[![Zoom H5 Four-Track Portable Recorder](https://images-na.ssl-images-amazon.com/images/I/71Efdq%2B6KrL._SY300_.jpg)](http://www.amazon.com/Zoom-H5-Four-Track-Portable-Recorder/dp/B00KCXMBES)  
+* 3 of these [Giant Squid Audio Lab Omnidirectional Microphone](http://www.amazon.com/Giant-Squid-Audio-Lab-Omnidirectional/dp/B00HWMG44U)  
+
+[![Giant Squid Audio Lab Omnidirectional Microphone](https://images-na.ssl-images-amazon.com/images/I/41nUpfYEjuL._SX300_.jpg)](http://www.amazon.com/Giant-Squid-Audio-Lab-Omnidirectional/dp/B00HWMG44U)  
+* 2 of these [Rode VXLR Adapter for VideoMic Mini-Jack Female to XLR Male](http://www.amazon.com/Rode-VXLR-Adapter-VideoMic-Mini-Jack/dp/B000Y021NA)  
+
+[![Rode VXLR Adapter for VideoMic Mini-Jack Female to XLR Male](https://images-na.ssl-images-amazon.com/images/I/510jfRwyToL._SY200_.jpg)](http://www.amazon.com/Rode-VXLR-Adapter-VideoMic-Mini-Jack/dp/B000Y021NA)  
 * Spare AA batteries for the recorder, but probably best to power the recorder via USB cable to laptop or USB -> AC adapter (the recorder comes with the proper usb cable)
 * [Higher performance SD cards](http://www.amazon.com/Transcend-Class-UHS-1-Memory-TS32GSDHC10U1E/dp/B008CVHLT2)
 * Decent headphones or earbuds to monitor and check levels whenever you set up.
@@ -89,7 +95,7 @@ The best option is to find and hire a sound engineer who already has all the rig
 You really don't want to do this, it takes many hours and is the most time-consuming aspect. The best free audio editing software is probably [Audacity](http://www.audacityteam.org/), it's fine and widely used. [Adobe Audition](http://www.adobe.com/products/audition/features.html) is a commercial option and [Pro Tools](http://www.amazon.com/gp/product/B00VXO7WB2) is the pro shit. Find someone you can hire to do this part for you, it's worth the time saved and a good editor makes a huge difference - they can salvage poor quality recordings, get rid of all the "ums", fix levels, and export the proper quality and settings for podcast consumption.  
 
 ### Hosting  
-Before you can submit to iTunes you need to get a podcast host. Hosting is kindof a pain in the ass. iTunes doesn't host any files, so you have to serve the files from somewhere else and you have to generate a valid RSS feed for iTunes to consume. I looked at [libsyn](http://www.libsyn.com/plans-pricing/), you could start with the 250Mb (of storage) plan for $15/month, but that's probably only adequate for around 6 podcasts of ~45 minutes each, so you'll exceed your storage relatively quickly. Libsyn is full-featured, but their interface is ... I ended up switching to [Simplecast](https://simplecast.com/) and so far like it much better. Some other hosting options are [listed on the Apple site](https://itunespartner.apple.com/en/podcasts/partnersearch).
+Before you can submit to iTunes you need to get a podcast host. Hosting is kindof a pain in the ass. iTunes doesn't host any files, so you have to serve the files from somewhere else and you have to generate a valid RSS feed for iTunes to consume. I looked at [libsyn](http://www.libsyn.com/plans-pricing/), you could start with the 250Mb (of storage) plan for $15/month, but that's probably only adequate for around 6 podcasts of ~45 minutes each, so you'll exceed your storage relatively quickly. Libsyn is full-featured, but their interface is ... I ended up switching to [Simplecast](https://simplecast.com/) and so far like it much better. You can also host exclusively on [Soundcloud](https://soundcloud.com/) and [submit to itunes from there](https://on.soundcloud.com/creator-guide/podcasting), the podcasting tools just don't feel as developed/granular here. Some other hosting options are [listed on the Apple site](https://itunespartner.apple.com/en/podcasts/partnersearch).
 
 ### Distribution  
 
